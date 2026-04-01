@@ -1,0 +1,66 @@
+[
+    {
+        "id": 1,
+        "category": "men",
+        "name": "BLUE",
+        "price": 5.00,
+        "image": "men/1.jfif",
+        "info": "The scent of individuality"
+    },
+    {
+        "id": 2,
+        "category": "men",
+        "name": "AVENTUS",
+        "price": 6.34,
+        "image": "men/2.webp",
+        "info": "Unleash your inner allure"
+    },
+    {
+        "id": 3,
+        "category": "men",
+        "name": "BLACK MAMBA",
+        "price": 9.00,
+        "image": "men/3.webp",
+        "info": "Where fragrance finds its muse"
+    },
+    {
+        "id": 4,
+        "category": "women",
+        "name": "SAUVAGE",
+        "price": 9.10,
+        "image": "men/4.webp",
+        "info": "Embrace the extraordinary"
+    },
+    {
+        "id": 5,
+        "category": "women",
+        "name": "POLO",
+        "price": 18.00,
+        "image": "men/5.jfif",
+        "info": "A fragrance as rare as you"
+    },
+    {
+        "id": 6,
+        "category": "kids",
+        "name": "TOIELETTE",
+        "price": 20.00,
+        "image": "men/6.webp",
+        "info": "Evoke the essence of uniqueness"
+    },
+    {
+        "id": 7,
+        "category": "kids",
+        "name": "LEBOOK",
+        "price": 9.00,
+        "image": "KIDS/1.jpg",
+        "info": "A fragrance as rare as you"
+    },
+    {
+        "id": 8,
+        "category": "kids",
+        "name": "MEMORY",
+        "price": 36.50,
+        "image": "KIDS/2.jpg",
+        "info": "KIDS perfume."
+    }
+]
